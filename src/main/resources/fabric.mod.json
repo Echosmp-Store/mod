@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "actester",
+  "version": "${version}",
+  "name": "AC Tester",
+  "description": "Test-client mod for training staff and testing anti-cheat on your own private server.",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.actester.ACTesterClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": ">=26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
